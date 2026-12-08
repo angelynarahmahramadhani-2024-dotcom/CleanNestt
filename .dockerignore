@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+bin/
+docs/
+*.exe
+*.test
+*.out
+*.pdf
+*.md
+server_*.txt
