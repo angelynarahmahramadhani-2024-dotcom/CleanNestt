@@ -1,6 +1,6 @@
 -- ==========================================================
 -- CLEANNEST: SISTEM MANAJEMEN LAUNDRY (KILOAN & SATUAN)
--- Migration: 000001_init_schema.up.sql
+-- Migration: 001_init_schema.sql
 -- ==========================================================
 
 -- 1. Tabel users
@@ -85,7 +85,7 @@ CREATE TABLE IF NOT EXISTS order_status_logs (
     changed_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
 );
 
--- Indexing untuk optimasi query pencarian & filter
+-- Indexes
 CREATE INDEX IF NOT EXISTS idx_users_email ON users(email);
 CREATE INDEX IF NOT EXISTS idx_customers_phone ON customers(phone);
 CREATE INDEX IF NOT EXISTS idx_customers_user_id ON customers(user_id);
